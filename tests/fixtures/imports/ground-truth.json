@@ -1,0 +1,14 @@
+{
+  "nodes": ["all-imports.ts", "dep1.ts", "dep2.ts", "dep3.ts"],
+  "edges": [
+    { "from": "all-imports.ts", "to": "dep1.ts", "type": "import" },
+    { "from": "all-imports.ts", "to": "dep2.ts", "type": "import" },
+    { "from": "all-imports.ts", "to": "dep3.ts", "type": "import" }
+  ],
+  "impacts": {
+    "dep1.ts": ["all-imports.ts"],
+    "dep2.ts": ["all-imports.ts"],
+    "dep3.ts": ["all-imports.ts"],
+    "all-imports.ts": []
+  }
+}

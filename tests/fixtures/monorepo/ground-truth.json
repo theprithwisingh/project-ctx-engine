@@ -1,0 +1,10 @@
+{
+  "nodes": ["packages/core/src/index.ts", "packages/api/src/index.ts"],
+  "edges": [
+    { "from": "packages/api/src/index.ts", "to": "packages/core/src/index.ts", "type": "import" }
+  ],
+  "impacts": {
+    "packages/core/src/index.ts": ["packages/api/src/index.ts"],
+    "packages/api/src/index.ts": []
+  }
+}

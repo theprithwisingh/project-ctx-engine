@@ -1,0 +1,10 @@
+{
+  "nodes": ["src/repo.ts", "prisma/schema.prisma"],
+  "edges": [
+    { "from": "src/repo.ts", "to": "prisma/schema.prisma", "type": "schema" }
+  ],
+  "impacts": {
+    "prisma/schema.prisma": ["src/repo.ts"],
+    "src/repo.ts": []
+  }
+}

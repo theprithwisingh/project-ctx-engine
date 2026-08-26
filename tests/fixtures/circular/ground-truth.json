@@ -1,0 +1,13 @@
+{
+  "nodes": ["node-a.ts", "node-b.ts", "node-c.ts"],
+  "edges": [
+    { "from": "node-a.ts", "to": "node-b.ts", "type": "import" },
+    { "from": "node-b.ts", "to": "node-c.ts", "type": "import" },
+    { "from": "node-c.ts", "to": "node-a.ts", "type": "import" }
+  ],
+  "impacts": {
+    "node-a.ts": ["node-c.ts", "node-b.ts"],
+    "node-b.ts": ["node-a.ts", "node-c.ts"],
+    "node-c.ts": ["node-b.ts", "node-a.ts"]
+  }
+}

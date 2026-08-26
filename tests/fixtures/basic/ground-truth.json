@@ -1,0 +1,10 @@
+{
+  "nodes": ["a.ts", "b.ts"],
+  "edges": [
+    { "from": "a.ts", "to": "b.ts", "type": "import" }
+  ],
+  "impacts": {
+    "b.ts": ["a.ts"],
+    "a.ts": []
+  }
+}

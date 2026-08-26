@@ -1,0 +1,10 @@
+{
+  "nodes": ["types.ts", "consumer.ts"],
+  "edges": [
+    { "from": "consumer.ts", "to": "types.ts", "type": "import" }
+  ],
+  "impacts": {
+    "types.ts": ["consumer.ts"],
+    "consumer.ts": []
+  }
+}

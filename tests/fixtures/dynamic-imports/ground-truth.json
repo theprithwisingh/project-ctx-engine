@@ -1,0 +1,10 @@
+{
+  "nodes": ["loader.ts", "lazy-module.ts"],
+  "edges": [
+    { "from": "loader.ts", "to": "lazy-module.ts", "type": "dynamic-import" }
+  ],
+  "impacts": {
+    "lazy-module.ts": ["loader.ts"],
+    "loader.ts": []
+  }
+}

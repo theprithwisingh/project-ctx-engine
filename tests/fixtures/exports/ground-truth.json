@@ -1,0 +1,10 @@
+{
+  "nodes": ["all-exports.ts", "source.ts"],
+  "edges": [
+    { "from": "all-exports.ts", "to": "source.ts", "type": "import" }
+  ],
+  "impacts": {
+    "source.ts": ["all-exports.ts"],
+    "all-exports.ts": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "nodes": ["lib/db.ts", "app/api/users/route.ts", "app/page.tsx"],
+  "edges": [
+    { "from": "app/api/users/route.ts", "to": "lib/db.ts", "type": "import" }
+  ],
+  "impacts": {
+    "lib/db.ts": ["app/api/users/route.ts"],
+    "app/api/users/route.ts": [],
+    "app/page.tsx": []
+  }
+}

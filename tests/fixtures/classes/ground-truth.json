@@ -1,0 +1,14 @@
+{
+  "nodes": ["animal.ts", "dog.ts", "service.interface.ts", "user.service.ts"],
+  "edges": [
+    { "from": "dog.ts", "to": "animal.ts", "type": "import" },
+    { "from": "user.service.ts", "to": "service.interface.ts", "type": "import" },
+    { "from": "user.service.ts", "to": "dog.ts", "type": "import" }
+  ],
+  "impacts": {
+    "animal.ts": ["dog.ts", "user.service.ts"],
+    "dog.ts": ["user.service.ts"],
+    "service.interface.ts": ["user.service.ts"],
+    "user.service.ts": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "nodes": ["auth/user.ts", "admin/user.ts", "app.ts"],
+  "edges": [
+    { "from": "app.ts", "to": "auth/user.ts", "type": "import" }
+  ],
+  "impacts": {
+    "auth/user.ts": ["app.ts"],
+    "admin/user.ts": [],
+    "app.ts": []
+  }
+}

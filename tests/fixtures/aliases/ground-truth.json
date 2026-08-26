@@ -1,0 +1,10 @@
+{
+  "nodes": ["src/controllers/auth.controller.ts", "src/services/auth.service.ts"],
+  "edges": [
+    { "from": "src/controllers/auth.controller.ts", "to": "src/services/auth.service.ts", "type": "import" }
+  ],
+  "impacts": {
+    "src/services/auth.service.ts": ["src/controllers/auth.controller.ts"],
+    "src/controllers/auth.controller.ts": []
+  }
+}

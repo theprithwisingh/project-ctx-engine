@@ -1,0 +1,14 @@
+{
+  "nodes": ["barrel/mod-a.ts", "barrel/mod-b.ts", "barrel/index.ts", "consumer.ts"],
+  "edges": [
+    { "from": "barrel/index.ts", "to": "barrel/mod-a.ts", "type": "reexport" },
+    { "from": "barrel/index.ts", "to": "barrel/mod-b.ts", "type": "reexport" },
+    { "from": "consumer.ts", "to": "barrel/index.ts", "type": "import" }
+  ],
+  "impacts": {
+    "barrel/mod-a.ts": ["barrel/index.ts", "consumer.ts"],
+    "barrel/mod-b.ts": ["barrel/index.ts", "consumer.ts"],
+    "barrel/index.ts": ["consumer.ts"],
+    "consumer.ts": []
+  }
+}

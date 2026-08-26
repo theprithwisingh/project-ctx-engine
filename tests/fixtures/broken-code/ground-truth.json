@@ -1,0 +1,9 @@
+{
+  "nodes": ["broken-syntax.ts", "missing-import.ts", "valid.ts"],
+  "edges": [],
+  "impacts": {
+    "valid.ts": [],
+    "missing-import.ts": [],
+    "broken-syntax.ts": []
+  }
+}
