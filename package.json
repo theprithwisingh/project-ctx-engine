@@ -1,20 +1,39 @@
 {
-  "name": "token-reducer",
+  "name": "@theprithwisingh/ctx",
   "version": "1.0.0",
   "description": "Ultra-compact codebase context generator and dependency graph engine for AI",
   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "bin": {
     "ctx": "dist/cli/index.js"
   },
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc",
+    "prepublishOnly": "npm run build && npm test",
     "ctx": "tsx src/cli/index.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "benchmark": "tsx src/cli/index.ts benchmark test-project"
   },
-  "keywords": ["context", "token-reducer", "llm", "ast", "dependency-graph", "benchmark"],
-  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theprithwisingh/project-ctx-engine.git"
+  },
+  "keywords": [
+    "context",
+    "token-reducer",
+    "ctx",
+    "ast",
+    "dependency-graph",
+    "codebase-graph",
+    "llm-context",
+    "ai-agents"
+  ],
+  "author": "theprithwisingh",
   "license": "MIT",
   "dependencies": {
     "@babel/parser": "^7.26.9",
