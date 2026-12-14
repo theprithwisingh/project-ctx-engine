@@ -1,4 +1,38 @@
-# project-ctx-engine (`.ctx`)
+# ctx — Codebase Map & Context Compressor for AI Coding Agents
+
+**Turns a TypeScript / JavaScript codebase into a compact dependency map, so AI assistants and developers can understand an unfamiliar project in a few hundred tokens instead of tens of thousands, and see what a change will break before making it.**
+
+[![npm version](https://img.shields.io/npm/v/@theprithwisingh/ctx)](https://www.npmjs.com/package/@theprithwisingh/ctx) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](#license)
+
+<!-- 🎥 Demo: add a GIF of `ctx scan` and `ctx impact` at docs/demo.gif, then remove the comment markers:
+![ctx impact demo](./docs/demo.gif) -->
+
+## Why it's useful
+
+- **Smaller, sharper AI context.** Instead of pasting whole files, `ctx` gives an AI assistant the typed signatures, API routes, data models and module connections, without function bodies.
+- **Know the blast radius before you change code.** `ctx impact <file>` lists every file that depends on it, grouped by distance, so a bug fix doesn't quietly break something three layers away.
+- **Fast on big projects.** Re-scans only parse files that changed, and switching git branches doesn't leave stale entries behind.
+- **Safe by default.** `.env` files, keys and certificates are never read into the output.
+
+Built for jumping into unfamiliar codebases: map the architecture first, then fix or extend it with confidence.
+
+## Install from npm
+
+```bash
+npm install -g @theprithwisingh/ctx
+
+cd your-project
+ctx init                              # create .ctx config
+ctx scan                              # build the graph and project.ctx
+ctx impact src/auth/auth.service.ts   # what depends on this file?
+ctx read payments                     # compact context for one feature
+```
+
+Or run it once without installing: `npx @theprithwisingh/ctx scan`
+
+---
+
+## Technical overview
 
 > **High-Performance AST-Driven Semantic Dependency Graph & Context Compressor for AI Coding Assistants**
 
@@ -90,3 +124,11 @@ AI Context Reduction:       ✔ PASS (65% – 90% token reduction on task contex
 ## License
 
 MIT
+
+
+## About the developer
+
+Built by **Prithwi Singh**, a full-stack developer working with TypeScript, Node.js, Next.js and AI tooling.
+I build MVPs, AI-powered SaaS features and API integrations, and I'm comfortable taking over existing codebases.
+
+✉️ theprithwisingh@gmail.com <!-- · 💼 Hire me on Upwork: [your Upwork profile link] -->
